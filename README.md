@@ -14,6 +14,7 @@ I build React and TypeScript interfaces for warehouse robotics and cloud platfor
 
 ## Engineering work
 
+- Led the redesign of the robot operator interface so warehouse teams could adopt new workflows while existing customers kept their familiar layout.
 - Extracted order management from a shared frontend using Webpack Module Federation so teams could release independently.
 - Reduced a cloud console’s frontend bundle from about 18 MB to 2 MB by tracing unused styles and removing redundant dependencies.
 - Built a React dashboard and a Python/FastAPI service for robot charging history and fault alerts. The module has completed testing and awaits rollout.
